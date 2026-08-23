@@ -1,0 +1,16 @@
+# Core Deep Learning Libraries
+tensorflow>=2.11.0
+keras>=3.0.0
+
+# Web Application
+streamlit>=1.30.0
+
+# Data Processing and Utilities
+numpy>=1.23.0
+pandas>=2.0.0
+scikit-learn>=1.2.0
+pillow>=9.3.0
+
+# Visualization and Computer Vision
+matplotlib>=3.6.0
+opencv-python>=4.6.0
